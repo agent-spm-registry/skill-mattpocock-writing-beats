@@ -1,0 +1,13 @@
+name: "writing-beats"
+scope: "@mattpocock"
+version: "1.0.0"
+description: "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it."
+license: "MIT"
+author: "mattpocock"
+entry: "SKILL.md"
+upstream:
+  repo: "mattpocock/skills"
+  branch: "main"
+  path: "skills/in-progress/writing-beats"
+  commit: "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
+  url: "https://github.com/mattpocock/skills/tree/main/skills/in-progress/writing-beats"
